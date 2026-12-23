@@ -44,3 +44,12 @@ generated-code freshness, and deprecation behavior should be checked during rele
 
 From `sequoia-sdk/`, follow its README and Makefile for setup, generated protos, checks, and build.
 The focused tests are under `sequoia-sdk/tests/`; the examples are under `sequoia-sdk/examples/`.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
